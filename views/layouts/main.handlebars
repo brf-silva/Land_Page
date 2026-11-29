@@ -1,0 +1,69 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/script.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <ul class="horizontal">
+        <li class="item-container">
+          <a class="item-list" href="/">Home</a>
+        </li>
+        <li class="item-container">
+          <a class="item-list" href="/all">Produtos</a>
+        </li>
+        <li class="item-container"><a class="item-list">Novidades</a></li>
+        <li class="item-container"><a class="item-list">Linha Office</a></li>
+        <li class="item-container"><a
+            class="item-list"
+            href="/add"
+          >Mais</a></li>
+        <li class="item-container">
+          <div class="search-container">
+            <svg
+              class="search-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 30 30"
+            >
+              <circle
+                cx="13"
+                cy="13"
+                r="8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+              />
+              <line
+                x1="19"
+                y1="19"
+                x2="26"
+                y2="26"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+            </svg>
+            <input
+              class="search"
+              type="search"
+              placeholder="Pesquisar"
+              name="search"
+            />
+            <button
+              class="clear-btn hide"
+              id="clear-bnt"
+              onclick="clearSearch()"
+            >
+              X
+            </button>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    {{{body}}}
+    <footer><h4>BlackWolf &copy; 2026 </h4></footer>
+  </body>
+</html>

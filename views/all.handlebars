@@ -1,0 +1,27 @@
+<div class="container">
+  <h1>Todos os Produtos:</h1>
+  <div class="container-product">
+
+    {{#each products}}
+
+      <div class="card">
+        <div class="product">
+          <a href="/details/{{this.id}}">
+
+            <div class="img-container">
+              <img src="{{this.image}}" />
+            </div>
+
+            <h1>{{this.name}}</h1>
+
+            <div class="information">
+              <p>{{this.description}}</p>
+            </div>
+
+          </a>
+        </div>
+      </div>
+
+    {{/each}}
+  </div>
+</div>
