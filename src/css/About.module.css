@@ -1,0 +1,15 @@
+.container {
+  color: #fff;
+  margin: 10em;
+  text-align: center;
+}
+
+.container h1 {
+  margin-bottom: 1em;
+}
+
+.container p {
+  color: transparent;
+  background: linear-gradient(to right, #800199, #800080, #800199, #800080);
+  background-clip: text;
+}

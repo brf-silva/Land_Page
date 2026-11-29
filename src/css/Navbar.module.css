@@ -1,0 +1,95 @@
+nav {
+  background-color: black;
+  width: 100%;
+  height: auto;
+}
+
+.horizontal {
+  top: 0;
+  padding: 10px 40px;
+  list-style: none;
+  align-items: center;
+}
+
+.order {
+  display: flex;
+  justify-content: space-between;
+}
+
+.order div {
+  display: flex;
+  align-items: center;
+}
+
+.item_container {
+  float: left;
+  display: block;
+}
+.item_container a {
+  color: #fff;
+  background-color: transparent;
+  margin: 5px;
+  padding: 8px;
+  transition: 0.5s;
+  text-decoration: none;
+}
+
+.item_container a:hover {
+  color: purple;
+  cursor: pointer;
+}
+
+/*search*/
+.search_container {
+  position: relative;
+  width: 250px;
+}
+
+.search {
+  width: 100%;
+  height: 40px;
+  background-color: #111;
+  color: white;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding-left: 40px;
+  outline: none;
+}
+
+.search:focus {
+  border-color: purple;
+}
+
+.search::-webkit-search-cancel-button {
+  display: none;
+}
+
+.clear_btn {
+  font-family: helvetica;
+  font-size: 14px;
+  outline: none;
+  border: none;
+  color: white;
+  background-color: transparent;
+  cursor: pointer;
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.search_icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 18px;
+  width: 18px;
+  color: #777;
+  pointer-events: none;
+}
+
+.logo {
+  width: 215px;
+  height: 118px;
+}

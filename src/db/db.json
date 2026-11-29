@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Vortex Lite",
+      "category": "headset",
+      "price": "45,10",
+      "description": "É um heatset de ultima geração com fluidez sonora que retira a estatica, microfone com cancelamento de ruido"
+    },
+    {
+      "id": 2,
+      "name": "Void",
+      "category": "teclado",
+      "price": "28,99",
+      "description": "teclado reclinavel com suporte de aço, botoes mecanicos de alta durabilidade"
+    },
+    {
+      "id": 3,
+      "name": "Nexus",
+      "category": "mouse",
+      "price": "15,80",
+      "description": "com ajuste de dpi, leitura sesitive e 10.000 click e botões laterais configuraveis para seu melhor desenpenho"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+.container {
+  width: 100%;
+  min-height: 80vh;
+  color: #fff;
+  padding: 1em;
+}
+
+.container_product {
+  padding: 1em;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card {
+  border: 1px solid #fff;
+  width: 250px;
+  padding: 4px;
+  border-radius: 25px;
+  height: 300px;
+  margin-left: 40px;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: 10px 15px 35px 5px rgba(255, 255, 255, 0.8);
+}
+
+.product {
+  margin: 5px;
+}
+
+.product a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.card h1 {
+  margin: 10px;
+}
+
+.img_container {
+  max-width: 90%;
+  height: 110px;
+  margin: 3px auto;
+  border-bottom: 1px solid #fff;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.information {
+  padding: 1em;
+}
+
+.information p {
+  margin-bottom: 14px;
+}
