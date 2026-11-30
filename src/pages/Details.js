@@ -29,18 +29,20 @@ const Details = () => {
           <h1>Detalhes do produto: {product.name}</h1>
 
           <div className={style.item_container}>
-            <div className={style.image}>
-              <img
-                src={image}
-                alt={product.id}
-              />
-            </div>
-            <div className={style.information}>
-              <h2>R${product.price}</h2>
-              <div>
-                <p>Descrição: {product.description}</p>
+            <div className={style.card}>
+              <div className={style.image}>
+                <img
+                  src={image}
+                  alt={product.id}
+                />
               </div>
-              <p>Categoria: {product.category}</p>
+              <div className={style.information}>
+                <h2>R${product.price}</h2>
+                <div>
+                  <p>Descrição: {product.description}</p>
+                </div>
+                <p>Categoria: {product.category}</p>
+              </div>
             </div>
           </div>
         </>
