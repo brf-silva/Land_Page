@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/Land_Page/static/css/main.8344393f.css",
+    "main.js": "/Land_Page/static/js/main.b15dd0c1.js",
+    "static/media/imgP1.png": "/Land_Page/static/media/imgP1.df3e5f5ff486ad0aa0cc.png",
+    "static/media/produto 2.png": "/Land_Page/static/media/produto 2.6d715cd52643afde4c70.png",
+    "static/media/imgP3.png": "/Land_Page/static/media/imgP3.f641dfb0f6f1e214bcfb.png",
+    "static/media/produto 1.png": "/Land_Page/static/media/produto 1.978f3a671c087cb39b54.png",
+    "static/media/imgP2.png": "/Land_Page/static/media/imgP2.a7b8f47cc3d52613b425.png",
+    "static/media/produto 3.png": "/Land_Page/static/media/produto 3.42903802c54c2840a6f5.png",
+    "static/media/blackwolf_logo.svg": "/Land_Page/static/media/blackwolf_logo.f056e3209c31d912fefbed47cce539df.svg",
+    "index.html": "/Land_Page/index.html",
+    "static/media/lupa.svg": "/Land_Page/static/media/lupa.2a30360e6a7c861964158a15efd95ba3.svg",
+    "static/media/arrow-right-circle-fill.svg": "/Land_Page/static/media/arrow-right-circle-fill.7c2248a40e1809ee0d9b8375ef074fcf.svg",
+    "static/media/arrow-left-circle-fill.svg": "/Land_Page/static/media/arrow-left-circle-fill.effcc43981807b245aae7f8548c34d96.svg",
+    "main.8344393f.css.map": "/Land_Page/static/css/main.8344393f.css.map",
+    "main.b15dd0c1.js.map": "/Land_Page/static/js/main.b15dd0c1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8344393f.css",
+    "static/js/main.b15dd0c1.js"
+  ]
+}
